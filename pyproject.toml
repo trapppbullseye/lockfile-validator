@@ -1,0 +1,8 @@
+[project]
+name = "lockfile-validator"
+version = "1.0.0"
+description = "lockfile-validator"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
